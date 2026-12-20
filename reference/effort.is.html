@@ -76,7 +76,7 @@ fleet dynamics.</p>
 
 
 <dl><dt id="arg-stk">stk<a class="anchor" aria-label="anchor" href="#arg-stk"></a></dt>
-<dd><p>An <a href="http://flrproject.org/FLCore/reference/FLStock.html" class="external-link">FLCore::FLStock</a> object containing stock and fishery
+<dd><p>An <a href="https://flrproject.org/FLCore/reference/FLStock.html" class="external-link">FLCore::FLStock</a> object containing stock and fishery
 information.</p></dd>
 
 
@@ -93,9 +93,9 @@ mortality is calculated. Defaults to <code>args$nsqy</code> as supplied by
 
 
 <dt id="arg-fref">Fref<a class="anchor" aria-label="anchor" href="#arg-fref"></a></dt>
-<dd><p>Numeric or <a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>. Reference fishing mortality
+<dd><p>Numeric or <a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>. Reference fishing mortality
 used as the denominator when computing the multiplier. Defaults to the
-mean of <code><a href="http://flrproject.org/FLCore/reference/fbar.html" class="external-link">FLCore::fbar()</a></code> over the <code>nyears</code> years ending at <code>dy</code> (the
+mean of <code><a href="https://flrproject.org/FLCore/reference/fbar.html" class="external-link">FLCore::fbar()</a></code> over the <code>nyears</code> years ending at <code>dy</code> (the
 final data year).</p></dd>
 
 
@@ -105,7 +105,7 @@ automatically by <code><a href="https://rdrr.io/pkg/mse/man/mp.html" class="exte
 
 
 <dt id="arg-tracking">tracking<a class="anchor" aria-label="anchor" href="#arg-tracking"></a></dt>
-<dd><p>An <a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> used to record intermediate
+<dd><p>An <a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> used to record intermediate
 values and decisions during MP evaluation, passed through unchanged by
 this method.</p></dd>
 
@@ -128,7 +128,7 @@ relative to the correct historical year.</p></dd>
     <p>The effort multiplier is defined as
 $$m = \frac{Ftarget}{F_ref}$$
 where \(F_target\) is the value in <code>ctrl$value</code> as set by the
-HCR and \(F_ref\) is the mean <code><a href="http://flrproject.org/FLCore/reference/fbar.html" class="external-link">FLCore::fbar()</a></code> over the most
+HCR and \(F_ref\) is the mean <code><a href="https://flrproject.org/FLCore/reference/fbar.html" class="external-link">FLCore::fbar()</a></code> over the most
 recent <code>nyears</code> years of data.</p>
 <p>Setting <code>ctrl$relYear</code> tells <code>FLasher::fwd()</code> to express the effort target
 relative to the effort observed in that reference year, effectively turning
@@ -138,8 +138,8 @@ the absolute F recommendation into a proportional change instruction.</p>
     </div>
     <div id="see-also">
     <h2>See also</h2>
-    <div class="dont-index"><p><code><a href="https://rdrr.io/pkg/mse/man/mp.html" class="external-link">mse::mp()</a></code>, <code><a href="https://rdrr.io/pkg/mse/man/split.is.html" class="external-link">mse::split.is()</a></code>, <code><a href="https://rdrr.io/pkg/mse/man/mpCtrl-class.html" class="external-link">mse::mpCtrl()</a></code>, <code><a href="https://rdrr.io/pkg/mse/man/mseCtrl-class.html" class="external-link">mse::mseCtrl()</a></code>,
-<code><a href="http://flrproject.org/FLCore/reference/fbar.html" class="external-link">FLCore::fbar()</a></code></p></div>
+    <div class="dont-index"><p><code><a href="https://rdrr.io/pkg/mse/man/mp.html" class="external-link">mse::mp()</a></code>, <code>mse::split.is()</code>, <code><a href="https://rdrr.io/pkg/mse/man/mpCtrl-class.html" class="external-link">mse::mpCtrl()</a></code>, <code><a href="https://rdrr.io/pkg/mse/man/mseCtrl-class.html" class="external-link">mse::mseCtrl()</a></code>,
+<code><a href="https://flrproject.org/FLCore/reference/fbar.html" class="external-link">FLCore::fbar()</a></code></p></div>
     </div>
     <div id="author">
     <h2>Author</h2>

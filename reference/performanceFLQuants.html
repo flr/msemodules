@@ -53,7 +53,7 @@ iterations preserved in the iter dimension."><meta property="og:image" content="
 
     <div class="ref-description">
     <p>Transforms a performance statistics <code>data.table</code>, or an <code>FLmse</code>/<code>FLmses</code>
-object, into one or more <a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> objects organized by
+object, into one or more <a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> objects organized by
 management procedure, with statistics in the first (<code>quant</code>) dimension and
 iterations preserved in the <code>iter</code> dimension.</p>
     </div>
@@ -69,20 +69,20 @@ iterations preserved in the <code>iter</code> dimension.</p>
 
 
 <dl><dt id="arg-x">x<a class="anchor" aria-label="anchor" href="#arg-x"></a></dt>
-<dd><p>An object of class <a href="https://rdrr.io/pkg/mse/man/FLmse-class.html" class="external-link">mse::FLmse</a>, mse::FLmses, or a
+<dd><p>An object of class <a href="https://rdrr.io/pkg/mse/man/FLmse-class.html" class="external-link">mse::FLmse</a>, <a href="https://rdrr.io/pkg/mse/man/FLmses-class.html" class="external-link">mse::FLmses</a>, or a
 <code>data.table</code>. When <code>x</code> is an <code>FLmse</code> or <code>FLmses</code>, the performance slot is
 extracted automatically via <code><a href="https://rdrr.io/pkg/mse/man/performance.html" class="external-link">mse::performance()</a></code>. When <code>x</code> is a
 <code>data.table</code>, it must contain at least the columns <code>statistic</code>, <code>year</code>,
 <code>iter</code>, <code>data</code>, and <code>mp</code>. An optional <code>biol</code> column, present in outputs
 from <code><a href="https://rdrr.io/pkg/mse/man/mp.html" class="external-link">mse::mp()</a></code> on <code>FLombf</code> operating models, is mapped to the <code>unit</code>
-dimension of the resulting <a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>.</p></dd>
+dimension of the resulting <a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>.</p></dd>
 
 </dl></div>
     <div id="value">
     <h2>Value</h2>
 
 <dl><dt><code>performanceFLQuants()</code></dt>
-<dd><p>A named list of <a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>
+<dd><p>A named list of <a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>
 objects, one per unique <code>mp</code> value. The first (<code>quant</code>) dimension is
 named by <code>statistic</code>; <code>year</code> and <code>iter</code> dimensions correspond to
 simulation years and iterations. When a <code>biol</code> column is present its
@@ -90,7 +90,7 @@ values populate the <code>unit</code> dimension.</p></dd>
 
 <dt><code>performanceFLQuant()</code></dt>
 <dd><p>If the list contains exactly one element,
-that <a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> is returned directly; otherwise the full
+that <a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> is returned directly; otherwise the full
 named list is returned.</p></dd>
 
 
@@ -101,12 +101,12 @@ named list is returned.</p></dd>
 <code>performanceFLQuant()</code> is a convenience wrapper that unwraps the list when
 only one MP is present.</p>
 <p>Conversion from <code>data.table</code> to <code>FLQuant</code> is delegated to
-<code>FLCore::as.FLQuant()</code>, which expects the columns to map unambiguously onto
+<code><a href="https://flrproject.org/FLCore/reference/as.FLQuant.html" class="external-link">FLCore::as.FLQuant()</a></code>, which expects the columns to map unambiguously onto
 the standard FLQuant dimensions. The <code>statistic</code> column populates the
 <code>quant</code> dimension and must therefore contain values meaningful as dimension
 names.</p>
 <p>When a <code>biol</code> column is present, <code><a href="https://rdrr.io/pkg/data.table/man/setattr.html" class="external-link">data.table::setnames()</a></code> renames it to
-<code>unit</code> before passing to <code>FLCore::as.FLQuant()</code>, leaving the original table
+<code>unit</code> before passing to <code><a href="https://flrproject.org/FLCore/reference/as.FLQuant.html" class="external-link">FLCore::as.FLQuant()</a></code>, leaving the original table
 unmodified.</p>
 <p>An informative error is raised if <code>x</code> is a <code>data.table</code> that does not
 contain all required columns (<code>statistic</code>, <code>year</code>, <code>iter</code>, <code>data</code>, <code>mp</code>).</p>
@@ -115,13 +115,13 @@ contain all required columns (<code>statistic</code>, <code>year</code>, <code>i
     <h2>Functions</h2>
 
 <ul><li><p><code>performanceFLQuants()</code>: Convenience wrapper returning a single
-<a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> directly when only one management procedure is
+<a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a> directly when only one management procedure is
 present, or the full named list otherwise.</p></li>
 </ul></div>
     <div id="see-also">
     <h2>See also</h2>
-    <div class="dont-index"><p><code><a href="https://rdrr.io/pkg/mse/man/performance.html" class="external-link">mse::performance()</a></code>, <a href="https://rdrr.io/pkg/mse/man/FLmse-class.html" class="external-link">mse::FLmse</a>, mse::FLmses,
-<a href="http://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>, <code>FLCore::as.FLQuant()</code>, <code><a href="writePerformance.html">readPerformance()</a></code>,
+    <div class="dont-index"><p><code><a href="https://rdrr.io/pkg/mse/man/performance.html" class="external-link">mse::performance()</a></code>, <a href="https://rdrr.io/pkg/mse/man/FLmse-class.html" class="external-link">mse::FLmse</a>, <a href="https://rdrr.io/pkg/mse/man/FLmses-class.html" class="external-link">mse::FLmses</a>,
+<a href="https://flrproject.org/FLCore/reference/FLQuant.html" class="external-link">FLCore::FLQuant</a>, <code><a href="https://flrproject.org/FLCore/reference/as.FLQuant.html" class="external-link">FLCore::as.FLQuant()</a></code>, <code><a href="writePerformance.html">readPerformance()</a></code>,
 <code><a href="writePerformance.html">writePerformance()</a></code></p></div>
     </div>
     <div id="author">

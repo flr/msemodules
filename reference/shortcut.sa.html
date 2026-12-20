@@ -107,7 +107,7 @@ compatible object.</p></dd>
 
 <dt id="arg-args">args<a class="anchor" aria-label="anchor" href="#arg-args"></a></dt>
 <dd><p>A list-like object containing dimensions and assessment settings
-needed by <code><a href="http://flrproject.org/FLCore/reference/spread.html" class="external-link">spread()</a></code>. In particular, this function assumes that variables
+needed by <code><a href="https://flrproject.org/FLCore/reference/spread.html" class="external-link">spread()</a></code>. In particular, this function assumes that variables
 such as <code>dy</code>, <code>y0</code>, <code>ay</code>, and <code>stock</code> become available after calling
 <code>spread(args)</code>.</p></dd>
 
@@ -136,13 +136,13 @@ recorded.</p></li>
 a full assessment model is not run, but an index or assessment quantity is
 approximated from the operating model using a direct transformation of stock
 state and observation-error-like deviations.</p>
-<p>The function proceeds as follows:</p><ol><li><p>values in <code>args</code> are unpacked using <code><a href="http://flrproject.org/FLCore/reference/spread.html" class="external-link">spread()</a></code>;</p></li>
+<p>The function proceeds as follows:</p><ol><li><p>values in <code>args</code> are unpacked using <code><a href="https://flrproject.org/FLCore/reference/spread.html" class="external-link">spread()</a></code>;</p></li>
 <li><p>the stock object is truncated to <code>end=dy</code> using <code><a href="https://rdrr.io/r/stats/window.html" class="external-link">window()</a></code>;</p></li>
 <li><p>the requested metric is computed by calling the function named in
 <code>metric</code> on <code>stk</code>;</p></li>
-<li><p>the result is collapsed across units using <code><a href="http://flrproject.org/FLCore/reference/dimSummaries.html" class="external-link">unitSums()</a></code>;</p></li>
+<li><p>the result is collapsed across units using <code><a href="https://flrproject.org/FLCore/reference/dimSummaries.html" class="external-link">unitSums()</a></code>;</p></li>
 <li><p>stochastic deviations are applied over the period from <code>y0</code> to <code>dy</code>;</p></li>
-<li><p>the resulting quantity is wrapped in an <code><a href="http://flrproject.org/FLCore/reference/FLQuants.html" class="external-link">FLQuants()</a></code> object and named
+<li><p>the resulting quantity is wrapped in an <code><a href="https://flrproject.org/FLCore/reference/FLQuants.html" class="external-link">FLQuants()</a></code> object and named
 with the selected metric;</p></li>
 <li><p>convergence is recorded in <code>tracking</code> by setting
 <code>"conv.est"</code> to <code>1</code> for year <code>ay</code> and biological unit <code>stock</code>.</p></li>
@@ -167,7 +167,7 @@ other assessment-method signatures.</p></li>
 </ul></div>
     <div id="see-also">
     <h2>See also</h2>
-    <div class="dont-index"><p><code><a href="shortcut_devs.html">shortcut_devs()</a></code>, <code><a href="http://flrproject.org/FLCore/reference/ssb.html" class="external-link">FLCore::ssb()</a></code></p></div>
+    <div class="dont-index"><p><code><a href="shortcut_devs.html">shortcut_devs()</a></code>, <code><a href="https://flrproject.org/FLCore/reference/ssb.html" class="external-link">FLCore::ssb()</a></code></p></div>
     </div>
     <div id="author">
     <h2>Author</h2>
