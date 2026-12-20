@@ -37,7 +37,7 @@ expect_true(is(res, "FLQuants"))
 
 # DIM
 tab[, .(metric, year, iter)]
-dtab <- unname(unlist(tab[, lapply(.SD, uniqueN)])[c("run", "metric", "year", "iter")])
+dtab <- unname(unlist(tab[, lapply(.SD, uniqueN)])[c("mp", "metric", "year", "iter")])
 
 expect_equal(c(length(res), dim(res[[1]])[c(1,2,6)]), dtab)
 

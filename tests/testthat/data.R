@@ -23,9 +23,9 @@ te <- mp(om, oem=oem, ctrl=control, args=list(iy=2021, fy=2034))
 
 # RUN mps
 tes <- mps(om, oem=oem, ctrl=control, args=list(iy=2021, fy=2034),
-  hcr=list(target=c(0.18, 0.25, 0.25)))
+  hcr=list(target=c(0.18, 0.22, 0.25)))
 
-performance(tes) <- performance(tes, statistic=statistics)
+performance(tes) <- performance(tes, statistics=statistics)
 
 save(te, tes, file="mse.rda", compress="xz")
 
