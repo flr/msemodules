@@ -157,7 +157,7 @@ bank_borrow.is <- function(stk, ctrl, args, split=NULL, rate = NULL, diff = 0.15
   ctrl$value <- tac + borrowing - banking
 
   # split TODO: isys to accept multiple mseCtrls
-  # res <- split.is(stk, ctrl, split, quant = "catch", args, tracking)
+  # res <- splitQuant.is(stk, ctrl, split, quant = "catch", args, tracking)
   # return(list(ctrl = res$ctrl, tracking = res$tracking))
 
   return(list(ctrl = ctrl, tracking = tracking))
@@ -215,7 +215,7 @@ bank_borrow.is <- function(stk, ctrl, args, split=NULL, rate = NULL, diff = 0.15
 #' An error is raised immediately if `ctrl$quant` is not one of `"f"`,
 #' `"fbar"`, or `"effort"`.
 #'
-#' @seealso [mse::mp()], [mse::split.is()], [mse::mpCtrl()], [mse::mseCtrl()],
+#' @seealso [mse::mp()], [mse::splitQuant.is()], [mse::mpCtrl()], [mse::mseCtrl()],
 #'   [FLCore::fbar()]
 #'
 #' @examples

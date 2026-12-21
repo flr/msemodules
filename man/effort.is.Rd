@@ -89,7 +89,7 @@ plot(om, effort.is = run, no_is = run_nois)
 
 }
 \seealso{
-\code{\link[mse:mp]{mse::mp()}}, \code{\link[mse:split.is]{mse::split.is()}}, \code{\link[mse:mpCtrl]{mse::mpCtrl()}}, \code{\link[mse:mseCtrl]{mse::mseCtrl()}},
+\code{\link[mse:mp]{mse::mp()}}, \code{\link[mse:splitQuant.is]{mse::splitQuant.is()}}, \code{\link[mse:mpCtrl]{mse::mpCtrl()}}, \code{\link[mse:mseCtrl]{mse::mseCtrl()}},
 \code{\link[FLCore:fbar]{FLCore::fbar()}}
 }
 \author{
