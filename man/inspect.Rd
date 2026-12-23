@@ -35,7 +35,8 @@ the module that produced it.
 }
 \examples{
 # Load example MP run
-data(mserun)
+data(pleruns)
+run <- pleruns[[1]]
 # Inspect all metrics
 inspect(run)
 # Inspect with different summary function

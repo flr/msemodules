@@ -64,8 +64,8 @@ globalVariables(c(".", "ay", "bufflow", "buffupp", "data", "data_lag", "dy",
 buffer.hcr <- function(stk, ind, metric='wmean',
   target=1, width=0.5, lim=max(target * 0.10, target - 2 * width), 
   bufflow=max(lim * 1.50, target - width), buffupp=target + width,
-  sloperatio=0.15, initial, nyears=4, dupp=NULL, dlow=NULL, all=TRUE, scale=FALSE,
-  ..., args, tracking) {
+  sloperatio=0.15, initial, nyears=4, dupp=NULL, dlow=NULL, all=TRUE, 
+  scale=FALSE, ..., args, tracking) {
 
   # EXTRACT args: dy, ay, mys, frq)
   spread(args)

@@ -703,12 +703,12 @@ periodsPerformance <- function(x, periods=list(), add=TRUE, ...) {
 
   # COMPUTE means per period
   grp <- if("label" %in% colnames(x))
-    quote(.(om, biol, type, run, mp, label, statistic, name, desc, iter))
+    quote(list(om, biol, mp, label, statistic, name, desc, iter))
   else
-    quote(.(om, biol, type, run, mp, statistic, name, desc, iter))
+    quote(list(om, biol, mp, statistic, name, desc, iter))
 
   res <- rbindlist(Map(function(pe, na, ye, en) {
-    x[year %in% pe,
+    x[year %in% pe[[1]],
       .(data=mean(data, na.rm=TRUE), period=na, year=as.numeric(NA), years=ye),
       by=eval(grp)]
     }, pe=periods, na=names(periods), ye=years, en=end))

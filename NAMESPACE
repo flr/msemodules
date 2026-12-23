@@ -8,10 +8,15 @@ importFrom("stats",
   "dist",
   "loess",
   "mad",
-  "setNames")
+  "setNames",
+  "simulate",
+  "uniroot")
 
 importFrom("FLasher",
   "fwdControl")
+
+importFrom("progressr",
+  "progressor")
 
 importFrom("FLife",
   "lhEql")

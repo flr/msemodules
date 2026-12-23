@@ -41,7 +41,8 @@ medmad <- function(x) paste0(format(median(x), digits=3), " (",
 #'
 #' @examples
 #' # Load example MP run
-#' data(mserun)
+#' data(pleruns)
+#' run <- pleruns[[1]]
 #' # Inspect all metrics
 #' inspect(run)
 #' # Inspect with different summary function
@@ -66,7 +67,8 @@ inspect <- function(tab, metrics=NULL, summary=medmad) {
   ord <- c("om", "obs", "est", "ind", "phcr", "hcr", "isys", "tm", "iem", "fb", "fwd")
 
   # SUBSET and REORDER existing
-  mets <- lapply(ord, function(x) allmetrics[allmetrics %like% x])
+  mets <- lapply(ord, function(x)
+    as.character(allmetrics[allmetrics %like% x]))
 
   metord <- unique(c("year", unlist(lapply(mets, function(x)
     c(x[!x %in% ord], x[x %in% ord])))))
@@ -179,6 +181,7 @@ trackingFLQuants <- function(x) {
 
   return(res)
 }
+#  }}}
 
 # decisions {{{
 
