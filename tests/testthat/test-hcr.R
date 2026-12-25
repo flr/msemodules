@@ -11,6 +11,16 @@
 # SETUP
 data(pleom)
 
+# SET control
+# ctl <- mpCtrl(
+  # est
+#  est=mseCtrl(method=cpue.ind, args=list(index="CPUE")),
+  # hcr
+#  hcr=mseCtrl(method=buffer.hcr, args=list(metric="ssb", initial=1150)))
+
+# tes <- mp(om, oem=oem, ctrl=ctl, args=list(iy=2026, fy=2035))
+
+
 # TEST:
 test_that("buffer.hcr runs", {
 

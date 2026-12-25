@@ -67,7 +67,9 @@ buffer.hcr <- function(stk, ind, metric='wmean',
   sloperatio=0.15, initial, nyears=4, dupp=NULL, dlow=NULL, all=TRUE, 
   scale=FALSE, ..., args, tracking) {
 
-  # EXTRACT args: dy, ay, mys, frq)
+  # CHECK required args
+
+  # EXTRACT mp args: dy, ay, mys, frq)
   spread(args)
 
   # COMPUTE and window metric
